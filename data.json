@@ -5,7 +5,7 @@
   "unit": "months",
   "note": "80% of cases are completed within this many months",
   "source": "https://egov.uscis.gov/processing-times/",
-  "updated": "2026-12-01T23:03:19.473Z",
+  "updated": "2026-12-02T04:44:41.989Z",
   "offices": [
     {
       "code": "AGA",
@@ -131,7 +131,7 @@
       "office": "Cleveland OH",
       "city": "Cleveland",
       "state": "OH",
-      "months": null
+      "months": 13
     },
     {
       "code": "CLM",
@@ -145,7 +145,7 @@
       "office": "Cranbury NJ",
       "city": "Cranbury",
       "state": "NJ",
-      "months": null
+      "months": 11.5
     },
     {
       "code": "DAL",
@@ -159,7 +159,7 @@
       "office": "Denver CO",
       "city": "Denver",
       "state": "CO",
-      "months": null
+      "months": 16
     },
     {
       "code": "DSM",
@@ -639,7 +639,7 @@
     }
   ],
   "previous": {
-    "updated": "2026-12-01T17:34:45.368Z",
+    "updated": "2026-12-01T23:03:19.473Z",
     "byCode": {
       "AGA": 14,
       "ALB": 12.5,
@@ -658,11 +658,8 @@
       "CHI": 14.5,
       "CHR": 14,
       "CIN": 13.5,
-      "CLE": 13,
       "CLM": 15.5,
-      "NJC": 11.5,
       "DAL": 14.5,
-      "DEN": 16,
       "DSM": 15.5,
       "DET": 15,
       "ELP": 13,
