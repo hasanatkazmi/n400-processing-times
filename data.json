@@ -5,7 +5,7 @@
   "unit": "months",
   "note": "80% of cases are completed within this many months",
   "source": "https://egov.uscis.gov/processing-times/",
-  "updated": "2026-12-04T05:25:13.136Z",
+  "updated": "2026-12-04T16:07:28.005Z",
   "offices": [
     {
       "code": "AGA",
@@ -639,7 +639,7 @@
     }
   ],
   "previous": {
-    "updated": "2026-12-04T02:09:17.905Z",
+    "updated": "2026-12-04T05:25:13.136Z",
     "byCode": {
       "AGA": 14,
       "ALB": 12.5,
