@@ -5,7 +5,7 @@
   "unit": "months",
   "note": "80% of cases are completed within this many months",
   "source": "https://egov.uscis.gov/processing-times/",
-  "updated": "2026-12-10T19:58:30.944Z",
+  "updated": "2026-12-11T00:20:43.227Z",
   "offices": [
     {
       "code": "AGA",
@@ -320,7 +320,7 @@
       "office": "Los Angeles County CA",
       "city": "Los Angeles County",
       "state": "CA",
-      "months": null
+      "months": 13
     },
     {
       "code": "LOU",
@@ -369,7 +369,7 @@
       "office": "Montgomery AL",
       "city": "Montgomery",
       "state": "AL",
-      "months": null
+      "months": 11
     },
     {
       "code": "MTL",
@@ -404,7 +404,7 @@
       "office": "New York City NY",
       "city": "New York City",
       "state": "NY",
-      "months": null
+      "months": 11.5
     },
     {
       "code": "NOR",
@@ -639,7 +639,7 @@
     }
   ],
   "previous": {
-    "updated": "2026-12-10T15:33:04.365Z",
+    "updated": "2026-12-10T19:58:30.944Z",
     "byCode": {
       "AGA": 14,
       "ALB": 12.5,
@@ -685,19 +685,16 @@
       "LAW": 20,
       "LNY": 14.5,
       "LOS": 14.5,
-      "LAC": 13,
       "LOU": 15,
       "MAN": 12,
       "MEM": 13.5,
       "MIA": 13,
       "MIL": 15,
       "SPM": 16,
-      "MGA": 11,
       "MTL": 12,
       "NTN": 16.5,
       "NEW": 14.5,
       "NOL": 16.5,
-      "NYC": 11.5,
       "NOR": 12.5,
       "OKL": 15,
       "OKC": 14,
