@@ -5,7 +5,7 @@
   "unit": "months",
   "note": "80% of cases are completed within this many months",
   "source": "https://egov.uscis.gov/processing-times/",
-  "updated": "2026-12-12T19:57:03.779Z",
+  "updated": "2026-12-12T23:18:46.403Z",
   "offices": [
     {
       "code": "AGA",
@@ -639,8 +639,9 @@
     }
   ],
   "previous": {
-    "updated": "2026-12-12T15:45:48.141Z",
+    "updated": "2026-12-12T19:57:03.779Z",
     "byCode": {
+      "AGA": 14,
       "ALB": 12.5,
       "ABQ": 13.5,
       "ANC": 18.5,
@@ -651,6 +652,7 @@
       "BNY": 13.5,
       "BUF": 17.5,
       "STA": 12,
+      "CHL": 12,
       "CHA": 12.5,
       "CLT": 13.5,
       "CHI": 14.5,
