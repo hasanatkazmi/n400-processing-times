@@ -5,14 +5,14 @@
   "unit": "months",
   "note": "80% of cases are completed within this many months",
   "source": "https://egov.uscis.gov/processing-times/",
-  "updated": "2026-12-12T00:39:29.766Z",
+  "updated": "2026-12-12T15:45:48.141Z",
   "offices": [
     {
       "code": "AGA",
       "office": "Agana GU",
       "city": "Agana",
       "state": "GU",
-      "months": 14
+      "months": null
     },
     {
       "code": "ALB",
@@ -89,7 +89,7 @@
       "office": "Charleston SC",
       "city": "Charleston",
       "state": "SC",
-      "months": 12
+      "months": null
     },
     {
       "code": "CHA",
@@ -639,7 +639,7 @@
     }
   ],
   "previous": {
-    "updated": "2026-12-11T21:11:22.195Z",
+    "updated": "2026-12-12T00:39:29.766Z",
     "byCode": {
       "AGA": 14,
       "ALB": 12.5,
