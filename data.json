@@ -5,7 +5,7 @@
   "unit": "months",
   "note": "80% of cases are completed within this many months",
   "source": "https://egov.uscis.gov/processing-times/",
-  "updated": "2026-12-17T14:36:22.145Z",
+  "updated": "2026-12-18T06:53:51.817Z",
   "offices": [
     {
       "code": "AGA",
@@ -145,7 +145,7 @@
       "office": "Cranbury NJ",
       "city": "Cranbury",
       "state": "NJ",
-      "months": 13
+      "months": null
     },
     {
       "code": "DAL",
@@ -166,7 +166,7 @@
       "office": "Des Moines IA",
       "city": "Des Moines",
       "state": "IA",
-      "months": 16.5
+      "months": null
     },
     {
       "code": "DET",
@@ -292,7 +292,7 @@
       "office": "Las Vegas NV",
       "city": "Las Vegas",
       "state": "NV",
-      "months": 17
+      "months": null
     },
     {
       "code": "LAW",
@@ -639,7 +639,7 @@
     }
   ],
   "previous": {
-    "updated": "2026-12-17T11:14:47.029Z",
+    "updated": "2026-12-17T14:36:22.145Z",
     "byCode": {
       "AGA": 14.5,
       "ALB": 13.5,
